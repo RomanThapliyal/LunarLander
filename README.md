@@ -35,10 +35,9 @@ A look at the lander in action.
 
 <div align="center">
 
-<!-- Replace with your actual gameplay GIF -->
-<img src="assets/gameplay.gif" width="85%" alt="Lunar Lander gameplay preview"/>
+https://github.com/user-attachments/assets/5fe70b6d-fce2-4af0-ac7e-da6179015b1a
 
-<sub>Gameplay footage</sub>
+<sub>Gameplay footage — Lunar Lander</sub>
 
 </div>
 </details>
